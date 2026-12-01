@@ -109,6 +109,19 @@ franchise_summary <- do.call(
 franchise_summary
 ```
 
+> The Franchise Summary Object:
+
+The ff_franchise_summary object creates a S3 summary with individual stats for each franchise in the league.
+
+```{r class}
+franchise_results <- ff_franchise_summary(FF_data)
+
+franchise_results
+
+class(franchise_results)
+```
+
+
 > Package Summary:
 
 This package does not produce a tell-all-tale for your fantasy football leagues success but it provides insight on the overall standings of each team that can lead to understanding the ripeness of a franchise and/or provide speculation on the futurity of each team. The long-game in a fantasy football dynasty league (Keeping the same players each year) is an ongoing management operation that requires strategic decision making in order to hold consistent results. Having these vitals to observe will help construct an organized plan to tactically draft/trade throughout the season to ensure longevity and defense against the opposing franchises in the league. 
