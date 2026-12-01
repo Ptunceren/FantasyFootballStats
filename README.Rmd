@@ -38,20 +38,15 @@ The dataset includes:
 
 Install using:
 
-```{r}
-remotes::install_github("Ptunceren/FantasyFootballStats")
-```
-
-
-Load package and dataset:
-
-```{r}
 library(devtools)
+
+install_github("Ptunceren/FantasyFootballStats")
+
+## Load package and dataset:
+
 library(FantasyFootballStats)
 
 data("FF_data")
-```
-
 
 ## Vignette
 
