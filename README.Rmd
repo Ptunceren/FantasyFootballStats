@@ -1,6 +1,4 @@
-
 ## FantasyFootballStats
-
 
 ## Overview
 
@@ -26,8 +24,6 @@ The dataset includes:
 291 observations and 7 variables.
 
 ## Installation
-
-Install using:
 
 library(devtools)
 
