@@ -1,34 +1,63 @@
+# Fantasy Football Statistics
 
- Fantasy Football Stats
+## Overview
 
-This package is for Fantasy Football Age analysis. 
+This R package provides functions for analyzing fantasy football
+player data for an entire league and between the individual franchises.
 
-The goal of FantasyFootballStats is to offer insight on specific age calculations for individual teams in fantasy football.
+The package includes functions to calculate:
 
-Examples:
+- Median Player Age
+- Mode Player Positions
+- Range Player Age
 
-# Load your dataset
-FF_data <- read.csv("FF_data.csv")
+These functions can be used to summarize player information
+and compare the 10 fantasy football franchises.
 
-# Separate the data by franchise
-team_data <- split(FF_data, FF_data$franchise_name)
+## Dataset
 
-# Calculate statistics for each franchise
-team_summary <- do.call(
-  rbind,
-  lapply(names(team_data), function(team) {
+The package uses the `FF_data` dataset, which contains
+information about my fantasy football league with player information.
 
-    data <- team_data[[team]]
+The dataset includes:
 
-    data.frame(
-      franchise = team,
-      players = nrow(data),
-      median_age = ff_median(data$age),
-      mode_position = paste(ff_mode(data$pos), collapse = ", "),
-      age_range = ff_range(data$age)
-    )
-  })
-)
+| Variable | Description |
+|----------|-------------|
+| franchise_name | Fantasy football franchise |
+| player_name | Player name |
+| pos | Player position |
+| team | NFL team |
+| age | Player age |
 
-# Display the results
-team_summary
+
+## Installation
+
+Install using:
+
+```{r}
+remotes::install_github("Ptunceren/FantasyFootballStats")
+```
+
+
+Load package and dataset:
+
+```{r}
+library(devtools)
+library(FantasyFootballStats)
+
+data("FF_data")
+```
+
+
+## Vignette
+
+For a more detailed tutorial, see the package vignette:
+
+"Analyzing Fantasy Football Franchises"
+
+The vignette demonstrates how to use the functions to explore the league statistics
+and a whole and compare the 10 franchises separately. 
+
+## Author
+
+Paul Tunceren
