@@ -14,3 +14,101 @@ knitr::opts_chunk$set(
 )
 ```
 
+> Introduction:
+
+This R package was created to analyze fantasy football data from my dynasty fantasy football league. The functions provided are descriptive statistics which include the Median, Mode and Range of either players age or position. The functions combined with the franchise teams give us 10 summarized calculations for each team. The goal is to gain insight for each franchises longevity, depth and leading positions in order to effectively draft/trade each season.
+
+> Loading the Package/Data
+
+```{r Packge}
+library(FantasyFootballStats)
+
+data("FF_data")
+```
+
+> The Sample dataset:
+
+The dataset I've put together for this package contains 291 observations and 7 variables. There are 10 franchises in the dataset that have supporting data including franchise names, player names, player positions, what team they play for, and player ages.
+
+```{r Dataset Preview}
+head(FF_data)
+str(FF_data)
+```
+> The Median Function:
+
+The median function can be used to calculate the median age of the entire league.
+
+```{r Median}
+ff_median(FF_data$age)
+```
+We can also use this function to calculate the median age of an individual franchises.
+
+```{r Median}
+luke_data <- subset(
+  FF_data,
+  franchise_name == "Luke"
+)
+
+ff_median(luke_data$age)
+```
+> The Mode Function:
+
+The mode function can be used to identify the most frequent position in the league.
+
+```{r Mode}
+ff_mode(FF_data$pos)
+```
+
+If we want to identify the most frequent position in an individual franchise.
+
+```{r Mode}
+ff_mode(luke_data$pos)
+```
+
+> The Range Function:
+
+The range function calculates the difference between the Maximum and Minimum ages of the players in the league.
+
+```{r Range}
+ff_range(FF_data$age)
+```
+We can also find age range for individual franchises.
+
+```{r Range}
+ff_range(luke_data$age)
+```
+
+> The Fracnhise Summary:
+
+The summary of the franchise will outline each franchise with their individual stats in order to compare each teams current vitals.
+
+```{r Franchise Summary}
+franchise_data <- split(
+  FF_data,
+  FF_data$franchise_name
+)
+
+franchise_summary <- do.call(
+  rbind,
+  lapply(names(franchise_data), function(franchise) {
+
+    team_data <- franchise_data[[franchise]]
+
+    data.frame(
+      franchise = franchise,
+      median_age = ff_median(team_data$age),
+      mode_position = paste(
+        ff_mode(team_data$pos),
+        collapse = ", "
+      ),
+      age_range = ff_range(team_data$age)
+    )
+  })
+)
+
+franchise_summary
+```
+
+> Package Summary:
+
+This package does not produce a tell-all-tale for your fantasy football leagues success but it provides insight on the overall standings of each team that can lead to understanding the ripeness of a franchise and/or provide speculation on the futurity of each team. The long-game in a fantasy football dynasty league (Keeping the same players each year) is an ongoing management operation that requires strategic decision making in order to hold consistent results. Having these vitals to observe will help construct an organized plan to tactically draft/trade throughout the season to ensure longevity and defense against the opposing franchises in the league. 
