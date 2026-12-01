@@ -1,8 +1,6 @@
 
-# Fantasy Football Statistics
+## FantasyFootballStats
 
-<!-- badges: start -->
-<!-- badges: end -->
 
 ## Overview
 
@@ -25,14 +23,7 @@ information about my fantasy football league with player information.
 
 The dataset includes:
 
-| Variable | Description |
-|----------|-------------|
-| franchise_name | Fantasy football franchise |
-| player_name | Player name |
-| pos | Player position |
-| team | NFL team |
-| age | Player age |
-
+291 observations and 7 variables.
 
 ## Installation
 
