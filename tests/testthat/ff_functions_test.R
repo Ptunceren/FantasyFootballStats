@@ -1,7 +1,7 @@
 library(testthat)
 library(FantasyFootballStats)
 
-test_that("ff_median calculates the median correctly", {
+test_that("ff_median calculates the median ages", {
   expect_equal(
     ff_median(c(10, 20, 30)),
     20
@@ -19,7 +19,7 @@ test_that("ff_median calculates the median correctly", {
 })
 
 
-test_that("ff_mode identifies the most frequent value", {
+test_that("ff_mode identifies the most frequent positions", {
   expect_equal(
     ff_mode(c("WR", "RB", "WR")),
     "WR"
@@ -38,7 +38,7 @@ test_that("ff_mode identifies the most frequent value", {
 })
 
 
-test_that("ff_range calculates the difference between max and min", {
+test_that("ff_range calculates the difference between max and min age", {
   expect_equal(
     ff_range(c(10, 20, 30)),
     20
