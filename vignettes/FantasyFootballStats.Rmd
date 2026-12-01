@@ -38,12 +38,12 @@ str(FF_data)
 
 The median function can be used to calculate the median age of the entire league.
 
-```{r Median}
+```{r Median League}
 ff_median(FF_data$age)
 ```
 We can also use this function to calculate the median age of an individual franchises.
 
-```{r Median}
+```{r Median Franchise}
 luke_data <- subset(
   FF_data,
   franchise_name == "Luke"
@@ -55,13 +55,13 @@ ff_median(luke_data$age)
 
 The mode function can be used to identify the most frequent position in the league.
 
-```{r Mode}
+```{r Mode League}
 ff_mode(FF_data$pos)
 ```
 
 If we want to identify the most frequent position in an individual franchise.
 
-```{r Mode}
+```{r Mode Franchise}
 ff_mode(luke_data$pos)
 ```
 
@@ -69,12 +69,12 @@ ff_mode(luke_data$pos)
 
 The range function calculates the difference between the Maximum and Minimum ages of the players in the league.
 
-```{r Range}
+```{r Range League}
 ff_range(FF_data$age)
 ```
 We can also find age range for individual franchises.
 
-```{r Range}
+```{r Range Franchise}
 ff_range(luke_data$age)
 ```
 
