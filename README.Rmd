@@ -1,5 +1,8 @@
 # Fantasy Football Statistics
 
+<!-- badges: start -->
+<!-- badges: end -->
+
 ## Overview
 
 This R package provides functions for analyzing fantasy football
