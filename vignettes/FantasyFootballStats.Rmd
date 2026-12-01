@@ -18,7 +18,7 @@ knitr::opts_chunk$set(
 
 This R package was created to analyze fantasy football data from my dynasty fantasy football league. The functions provided are descriptive statistics which include the Median, Mode and Range of either players age or position. The functions combined with the franchise teams give us 10 summarized calculations for each team. The goal is to gain insight for each franchises longevity, depth and leading positions in order to effectively draft/trade each season.
 
-> Install:
+> Installation:
 
 ```{r Install}
 library(devtools)
