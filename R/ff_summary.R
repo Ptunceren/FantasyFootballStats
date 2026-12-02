@@ -1,4 +1,4 @@
-#' @title Create a fantasy football franchise summary
+#' fantasy football franchise summary
 #'
 #' Creates a summary of player age and position for each franchise.
 #'

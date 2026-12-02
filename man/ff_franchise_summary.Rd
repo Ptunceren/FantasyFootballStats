@@ -2,9 +2,7 @@
 % Please edit documentation in R/ff_summary.R
 \name{ff_franchise_summary}
 \alias{ff_franchise_summary}
-\title{Create a fantasy football franchise summary
-
-Creates a summary of player age and position for each franchise.}
+\title{fantasy football franchise summary}
 \usage{
 ff_franchise_summary(data)
 }
@@ -15,7 +13,5 @@ ff_franchise_summary(data)
 An object of class \code{ff_franchise_summary}.
 }
 \description{
-Create a fantasy football franchise summary
-
 Creates a summary of player age and position for each franchise.
 }
