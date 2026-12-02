@@ -33,7 +33,7 @@ install_github("Ptunceren/FantasyFootballStats")
 
 library(FantasyFootballStats)
 
-data("FF_data")
+data("ff_data")
 
 ## Vignette
 
