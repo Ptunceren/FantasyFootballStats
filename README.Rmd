@@ -42,7 +42,12 @@ For a more detailed tutorial, see the package vignette:
 "Analyzing Fantasy Football Franchises"
 
 The vignette demonstrates how to use the functions to explore the league statistics
-and a whole and compare the 10 franchises separately. 
+as a whole and how to compare the 10 franchises separately. 
+
+## AI Use Statement
+
+I utilized ChatGPT for assistance on executing this package promptly and efficiently. All code was created, modified and reviewed by myself. 
+
 
 ## Author
 
