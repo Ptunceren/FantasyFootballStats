@@ -43,7 +43,7 @@ data("ff_data")
 
 For a more detailed tutorial, see the package vignette:
 
-"Analyzing Fantasy Football Franchises"
+'FantasyFootballStats.Rmd'
 
 The vignette demonstrates how to use the functions to explore the league statistics
 as a whole and how to compare the 10 franchises separately. 
