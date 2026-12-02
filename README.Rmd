@@ -16,7 +16,7 @@ and compare the 10 fantasy football franchises.
 
 ## Dataset
 
-The package uses the `FF_data` dataset, which contains
+The package uses the `ff_data` dataset, which contains
 information about my fantasy football league with player information.
 
 The dataset includes:
