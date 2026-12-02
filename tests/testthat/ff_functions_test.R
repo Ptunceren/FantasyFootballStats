@@ -1,6 +1,3 @@
-library(testthat)
-library(FantasyFootballStats)
-
 test_that("ff_median calculates the median ages", {
   expect_equal(
     ff_median(c(10, 20, 30)),

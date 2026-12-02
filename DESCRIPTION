@@ -8,7 +8,7 @@ License: MIT + file LICENSE
 Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-Suggests: 
+Suggests: FantasyFootballStats,
     knitr,
     rmarkdown,
     testthat (>= 3.0.0)

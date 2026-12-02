@@ -20,11 +20,8 @@ This R package was created to analyze fantasy football data from my dynasty fant
 
 > Installation:
 
-```{r Install}
 library(devtools)
 devtools::install_github("ptunceren/FantasyFootballStats")
-```
-
 
 > Loading the Package/Data
 
