@@ -28,7 +28,7 @@ devtools::install_github("ptunceren/FantasyFootballStats")
 ```{r Packge}
 library(FantasyFootballStats)
 
-data("FF_data")
+data("ff_data")
 ```
 
 > The Sample dataset:
@@ -36,21 +36,21 @@ data("FF_data")
 The dataset I've put together for this package contains 291 observations and 7 variables. There are 10 franchises in the dataset that have supporting data including franchise names, player names, player positions, what team they play for, and player ages.
 
 ```{r Dataset Preview}
-head(FF_data)
-str(FF_data)
+head(ff_data)
+str(ff_data)
 ```
 > The Median Function:
 
 The median function can be used to calculate the median age of the entire league.
 
 ```{r Median League}
-ff_median(FF_data$age)
+ff_median(ff_data$age)
 ```
 We can also use this function to calculate the median age of an individual franchises.
 
 ```{r Median Franchise}
 luke_data <- subset(
-  FF_data,
+  ff_data,
   franchise_name == "Luke"
 )
 
@@ -61,7 +61,7 @@ ff_median(luke_data$age)
 The mode function can be used to identify the most frequent position in the league.
 
 ```{r Mode League}
-ff_mode(FF_data$pos)
+ff_mode(ff_data$pos)
 ```
 
 If we want to identify the most frequent position in an individual franchise.
@@ -75,7 +75,7 @@ ff_mode(luke_data$pos)
 The range function calculates the difference between the Maximum and Minimum ages of the players in the league.
 
 ```{r Range League}
-ff_range(FF_data$age)
+ff_range(ff_data$age)
 ```
 We can also find age range for individual franchises.
 
@@ -89,8 +89,8 @@ The summary of the franchise will outline each franchise with their individual s
 
 ```{r Franchise Summary}
 franchise_data <- split(
-  FF_data,
-  FF_data$franchise_name
+  ff_data,
+  ff_data$franchise_name
 )
 
 franchise_summary <- do.call(
@@ -119,7 +119,7 @@ franchise_summary
 The ff_franchise_summary object creates a S3 summary with individual stats for each franchise in the league.
 
 ```{r class}
-franchise_results <- ff_franchise_summary(FF_data)
+franchise_results <- ff_franchise_summary(ff_data)
 
 franchise_results
 
