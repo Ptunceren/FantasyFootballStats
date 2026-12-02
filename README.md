@@ -30,6 +30,7 @@ The dataset includes:
 ## Installation
 
 library(testthat)
+
 library(devtools)
 
 install_github("Ptunceren/FantasyFootballStats")
