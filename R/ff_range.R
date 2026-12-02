@@ -1,7 +1,7 @@
 #' @title Calculate the range
 #'
 #' @param x A numeric vector.
-#' @param na.rm Logical. Should missing values be removed?
+#' @param na.rm Logical. To remove missing values.
 #' @return The difference between the maximum and minimum values.
 #' @export
 ff_range <- function(x, na.rm = TRUE) {

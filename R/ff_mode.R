@@ -1,7 +1,7 @@
 #' @title Calculate the mode
 #'
 #' @param x A numeric or categorical vector.
-#' @param na.rm Logical. Should missing values be removed?
+#' @param na.rm Logical. To remove missing values.
 #' @return The most frequent value or values.
 #' @export
 ff_mode <- function(x, na.rm = TRUE) {
